@@ -3,6 +3,32 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- Google Tag Manager and consent defaults -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    (function(){
+      var saved = null;
+      try { saved = JSON.parse(localStorage.getItem('echon_cookie_consent_v1')); } catch (error) {}
+      gtag('consent', 'default', {
+        analytics_storage: saved && saved.analytics ? 'granted' : 'denied',
+        ad_storage: saved && saved.marketing ? 'granted' : 'denied',
+        ad_user_data: saved && saved.marketing ? 'granted' : 'denied',
+        ad_personalization: saved && saved.marketing ? 'granted' : 'denied',
+        functionality_storage: 'granted',
+        security_storage: 'granted',
+        wait_for_update: 500
+      });
+    })();
+    (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+    new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+    j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+    'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+    })(window,document,'script','dataLayer','GTM-5TN4LF88');
+  </script>
+  <!-- End Google Tag Manager -->
+  <link rel="stylesheet" href="/consent.css">
+  <script defer src="/consent.js"></script>
   <meta name="description" content="Echon builds and runs revenue infrastructure for home service businesses, so calls, jobs, and invoices do not slip through the cracks.">
   <title>Echon | Revenue Infrastructure for Home Service Businesses</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -177,6 +203,9 @@
   </style>
 </head>
 <body>
+  <!-- Google Tag Manager (noscript) -->
+  <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TN4LF88" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+  <!-- End Google Tag Manager (noscript) -->
   <header class="site-nav"><div class="wrap"><a class="brand" href="#top" aria-label="Echon home"><span class="brand-mark">E</span><span class="brand-name">Echon</span></a><nav class="nav-links" aria-label="Primary navigation"><a href="#leak-map">Leak Map</a><a href="#systems">Systems</a><a href="#how">How It Works</a><a href="#fit">Who It’s For</a><a href="#faq">FAQ</a></nav><a class="button nav-cta" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book a Leak Audit</a></div></header>
   <main id="top">
     <section class="hero"><div class="wrap"><div class="hero-copy"><p class="eyebrow">Revenue infrastructure for home service businesses</p><h1>We make every call, job,<br>and invoice pay out.</h1><div class="hero-bottom"><p class="hero-lede">We build and run the systems that catch every call, remind every booking, and collect payment the day the job is done. You run the trucks. We plug the leaks.</p><div class="hero-action"><a class="button" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book a Leak Audit</a><span class="micro">30 minutes · See your leak math</span></div></div></div><div class="hero-meta"><div>HVAC · Plumbing · Roofing · Electrical</div><div>Echon / Revenue Systems / 2026</div></div></div></section>

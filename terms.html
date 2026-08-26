@@ -3,6 +3,32 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Google Tag Manager and consent defaults -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      (function(){
+        var saved = null;
+        try { saved = JSON.parse(localStorage.getItem('echon_cookie_consent_v1')); } catch (error) {}
+        gtag('consent', 'default', {
+          analytics_storage: saved && saved.analytics ? 'granted' : 'denied',
+          ad_storage: saved && saved.marketing ? 'granted' : 'denied',
+          ad_user_data: saved && saved.marketing ? 'granted' : 'denied',
+          ad_personalization: saved && saved.marketing ? 'granted' : 'denied',
+          functionality_storage: 'granted',
+          security_storage: 'granted',
+          wait_for_update: 500
+        });
+      })();
+      (function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
+      new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
+      j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src=
+      'https://www.googletagmanager.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);
+      })(window,document,'script','dataLayer','GTM-5TN4LF88');
+    </script>
+    <!-- End Google Tag Manager -->
+    <link rel="stylesheet" href="/consent.css">
+    <script defer src="/consent.js"></script>
     <title>Terms of Service — Echon AI LLC</title>
     <meta name="description" content="Terms of Service for Echon AI LLC's Revenue Infrastructure service, including trial, billing, guarantee, cancellation, and refund policy.">
     <style>
@@ -48,6 +74,9 @@
     </style>
 </head>
 <body>
+    <!-- Google Tag Manager (noscript) -->
+    <noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5TN4LF88" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <!-- End Google Tag Manager (noscript) -->
     <header>
         <a class="logo" href="/">Echon AI LLC</a>
         <nav><a href="/">&larr; Back to home</a></nav>
