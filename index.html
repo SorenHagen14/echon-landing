@@ -1,147 +1,203 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Echon AI LLC — Revenue Infrastructure for Home Service &amp; Trades Businesses</title>
-    <meta name="description" content="Echon AI LLC builds and runs revenue infrastructure for home service and trades businesses — automated lead capture, booking, follow-up, and reviews built on top of your CRM.">
-    <style>
-        * { margin: 0; padding: 0; box-sizing: border-box; }
-        html { scroll-behavior: smooth; }
-        body {
-            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: #0a0a0a;
-            color: #e5e5e5;
-            line-height: 1.6;
-        }
-        a { color: #e5e5e5; text-decoration: none; border-bottom: 1px solid #525252; }
-        a:hover { color: #ffffff; border-color: #ffffff; }
-        header {
-            display: flex;
-            align-items: center;
-            justify-content: space-between;
-            max-width: 900px;
-            margin: 0 auto;
-            padding: 1.5rem 2rem;
-        }
-        .logo { font-size: 1.25rem; font-weight: 700; color: #ffffff; border: none; }
-        nav a {
-            border: none;
-            color: #a3a3a3;
-            margin-left: 1.5rem;
-            font-size: 0.95rem;
-        }
-        nav a:hover { color: #ffffff; }
-        main { max-width: 900px; margin: 0 auto; padding: 0 2rem; }
-        .hero { text-align: center; padding: 5rem 0 4rem; }
-        h1 {
-            font-size: 2.5rem;
-            font-weight: 700;
-            color: #ffffff;
-            margin-bottom: 0.75rem;
-        }
-        .subtitle { font-size: 1.25rem; color: #a3a3a3; max-width: 640px; margin: 0 auto; }
-        section { padding: 3rem 0; border-top: 1px solid #262626; }
-        h2 { font-size: 1.75rem; color: #ffffff; margin-bottom: 1rem; }
-        h3 { font-size: 1.15rem; color: #ffffff; margin: 1.5rem 0 0.5rem; }
-        p { color: #a3a3a3; margin-bottom: 1rem; }
-        ul { color: #a3a3a3; margin: 0 0 1rem 1.25rem; }
-        li { margin-bottom: 0.5rem; }
-        .contact-box {
-            background: #171717;
-            border: 1px solid #262626;
-            border-radius: 8px;
-            padding: 1.5rem;
-            margin-top: 1rem;
-        }
-        footer {
-            border-top: 1px solid #262626;
-            margin-top: 3rem;
-            padding: 2rem;
-            text-align: center;
-            font-size: 0.9rem;
-            color: #737373;
-        }
-        footer a { color: #a3a3a3; }
-        footer p { margin-bottom: 0.4rem; color: #737373; }
-        @media (max-width: 480px) {
-            h1 { font-size: 1.75rem; }
-            .subtitle { font-size: 1rem; }
-            nav a { margin-left: 1rem; font-size: 0.85rem; }
-        }
-    </style>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Echon builds and runs revenue infrastructure for home service businesses, so calls, jobs, and invoices do not slip through the cracks.">
+  <title>Echon | Revenue Infrastructure for Home Service Businesses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root { --ground:#f1eee4; --surface:#faf7ef; --line:#d8d2c4; --muted:#6f6b61; --ink:#171714; --success:#376345; --accent:#8a5a36; --alert:#a33a2b; --page:1312px; }
+    * { box-sizing:border-box; }
+    html { scroll-behavior:smooth; }
+    body { margin:0; background:var(--ground); color:var(--ink); font-family:Inter,system-ui,sans-serif; -webkit-font-smoothing:antialiased; }
+    a { color:inherit; }
+    button,a { -webkit-tap-highlight-color:transparent; }
+    .wrap { width:min(var(--page),calc(100% - 128px)); margin:0 auto; }
+    .eyebrow { margin:0; color:var(--accent); font-size:12px; font-weight:700; letter-spacing:.16em; line-height:18px; text-transform:uppercase; }
+    .section-title { margin:14px 0 0; font:400 52px/60px Georgia,serif; letter-spacing:-.02em; }
+    .button { display:inline-flex; align-items:center; justify-content:center; min-height:48px; padding:0 22px; border:0; border-radius:12px; background:var(--ink); color:var(--surface); font-size:13px; font-weight:700; text-decoration:none; transition:transform .2s ease,background .2s ease; }
+    .button:hover { transform:translateY(-2px); background:#2b2b26; }
+    .button:focus-visible,.nav-links a:focus-visible,.footer-links a:focus-visible { outline:2px solid var(--accent); outline-offset:4px; }
+    .site-nav { height:92px; border-bottom:1px solid var(--line); }
+    .site-nav .wrap { height:100%; display:flex; align-items:center; justify-content:space-between; }
+    .brand { display:inline-flex; align-items:center; gap:14px; color:var(--ink); text-decoration:none; }
+    .brand-mark { width:36px; height:36px; display:grid; place-items:center; border-radius:50%; background:var(--ink); color:var(--surface); font:20px/1 Georgia,serif; }
+    .brand-name { font:26px/30px Georgia,serif; }
+    .nav-links { display:flex; align-items:center; gap:36px; }
+    .nav-links a { font-size:13px; font-weight:600; text-decoration:none; }
+    .nav-links a:hover { color:var(--accent); }
+    .nav-cta { min-height:44px; padding-inline:20px; }
+    .hero { min-height:748px; padding:96px 0 56px; }
+    .hero .wrap { min-height:596px; display:flex; flex-direction:column; justify-content:space-between; }
+    .hero-copy { max-width:1080px; }
+    .hero h1 { margin:28px 0; max-width:1050px; font:400 78px/86px Georgia,serif; letter-spacing:-.025em; }
+    .hero-bottom { display:flex; align-items:flex-start; gap:88px; }
+    .hero-lede { width:640px; margin:0; color:var(--muted); font-size:19px; line-height:30px; }
+    .hero-action { display:flex; flex-direction:column; align-items:flex-start; gap:14px; }
+    .hero-action .button { min-height:50px; padding-inline:24px; font-size:14px; }
+    .micro { color:var(--muted); font-size:12px; line-height:18px; }
+    .hero-meta { display:flex; justify-content:space-between; padding-top:20px; border-top:1px solid var(--line); color:var(--muted); font-size:11px; letter-spacing:.12em; line-height:16px; text-transform:uppercase; }
+    .dark-section { background:var(--ink); color:var(--surface); }
+    .leak-map { padding:112px 0; }
+    .section-head { display:flex; align-items:flex-end; justify-content:space-between; gap:64px; }
+    .section-head-copy { width:760px; }
+    .section-intro { width:370px; margin:0; color:var(--muted); font-size:16px; line-height:25px; }
+    .dark-section .section-intro { color:#b8b4aa; }
+    .dark-section .eyebrow { color:#b88762; }
+    .pipe-panel { margin-top:64px; padding:36px; border:1px solid #3a3934; border-radius:22px; background:#1d1d19; }
+    .pipe-row { display:grid; grid-template-columns:120px 1fr; align-items:center; min-height:220px; }
+    .pipe-row + .pipe-row { margin-top:24px; }
+    .pipe-label { color:#d9a39d; font-size:11px; font-weight:700; letter-spacing:.14em; line-height:16px; }
+    .pipe-label.success { color:#9cc1a6; }
+    .pipe-track { position:relative; display:grid; grid-template-columns:repeat(6,1fr); align-items:center; min-height:170px; }
+    .pipe-track::before,.pipe-track::after { content:""; position:absolute; left:4%; right:4%; top:84px; height:4px; border-radius:99px; background:var(--alert); }
+    .pipe-track::after { top:82px; height:1.5px; background:#e48a82; opacity:.75; }
+    .pipe-track.success::before { background:var(--success); }
+    .pipe-track.success::after { background:#8eba99; }
+    .pipe-stage { position:relative; z-index:1; height:170px; display:flex; flex-direction:column; align-items:center; text-align:center; }
+    .leak-name { min-height:42px; color:#d9a39d; font-size:10px; font-weight:600; letter-spacing:.1em; line-height:14px; }
+    .drop { width:12px; height:15px; margin-top:2px; border-radius:70% 30% 70% 70%; background:var(--alert); transform:rotate(45deg); }
+    .connector { width:2px; height:12px; background:var(--alert); }
+    .node { width:14px; height:14px; border:2px solid #d9a39d; border-radius:50%; background:#1d1d19; }
+    .pipe-track.success .node { width:17px; height:17px; margin-top:76px; border:2px solid #9cc1a6; box-shadow:inset 0 0 0 4px #1d1d19; background:var(--success); }
+    .stage-name { margin-top:34px; color:var(--surface); font-size:11px; font-weight:700; letter-spacing:.11em; }
+    .pipe-track.success .stage-name { margin-top:34px; }
+    .software { padding:72px 0; border-bottom:1px solid var(--line); background:var(--surface); }
+    .software-top { display:flex; justify-content:space-between; align-items:flex-end; }
+    .software h2 { margin:0; font:30px/38px Georgia,serif; }
+    .software p { width:430px; margin:0; color:var(--muted); font-size:13px; line-height:20px; text-align:right; }
+    .software-list { display:grid; grid-template-columns:repeat(4,1fr); margin-top:36px; border-bottom:1px solid var(--line); }
+    .software-list span { padding:18px 12px; border-right:1px solid var(--line); text-align:center; font-size:13px; font-weight:600; }
+    .software-list span:last-child { border-right:0; }
+    .systems { padding:112px 0; }
+    .systems-grid { display:grid; grid-template-columns:1.4fr 1fr 1.06fr; gap:16px; margin-top:52px; }
+    .system-card { min-height:310px; perspective:1100px; cursor:pointer; }
+    .system-card.small { min-height:270px; }
+    .card-inner { position:relative; width:100%; min-height:inherit; transform-style:preserve-3d; transition:transform .55s cubic-bezier(.2,.75,.25,1); }
+    .system-card.is-flipped .card-inner { transform:rotateY(180deg); }
+    .card-face { position:absolute; inset:0; display:flex; flex-direction:column; justify-content:space-between; padding:28px; border:1px solid var(--line); border-radius:16px; background:var(--surface); backface-visibility:hidden; }
+    .card-back { transform:rotateY(180deg); border-color:#3a3934; background:var(--ink); color:var(--surface); }
+    .card-label { color:var(--accent); font-size:11px; font-weight:700; letter-spacing:.14em; line-height:14px; text-transform:uppercase; }
+    .card-back .card-label { color:#b88762; }
+    .card-title { margin:0 0 10px; font:32px/39px Georgia,serif; }
+    .featured .card-title { font-size:38px; line-height:44px; }
+    .card-copy { margin:0; color:var(--muted); font-size:15px; line-height:23px; }
+    .card-back .card-copy { color:#d1cec5; }
+    .card-foot { padding-top:16px; border-top:1px solid var(--line); font-size:12px; font-weight:600; line-height:19px; }
+    .card-back .card-foot { border-color:#3a3934; color:#d9a39d; }
+    .secondary-systems { display:grid; grid-template-columns:repeat(4,1fr); gap:16px; margin-top:16px; }
+    .small .card-face { padding:24px; background:rgba(255,255,255,.54); }
+    .small .card-back { background:var(--ink); }
+    .small .card-title { font-size:27px; line-height:34px; }
+    .small .card-copy { font-size:14px; line-height:21px; }
+    .how { padding:112px 0; border-top:1px solid var(--line); border-bottom:1px solid var(--line); background:var(--surface); }
+    .how-head { display:flex; flex-direction:column; align-items:center; text-align:center; }
+    .how-head h2 { margin:0; font:52px/60px Georgia,serif; letter-spacing:-.02em; }
+    .how-head p { margin:14px 0 28px; font:28px/36px Georgia,serif; }
+    .steps { display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:56px; }
+    .step { min-height:280px; padding:28px 24px; border-top:3px solid var(--accent); background:var(--ground); }
+    .step:last-child { border-top-color:var(--success); }
+    .step-top { display:flex; justify-content:space-between; align-items:center; }
+    .step-number { width:36px; height:36px; display:grid; place-items:center; border-radius:50%; background:var(--ink); color:var(--surface); font-size:12px; font-weight:700; }
+    .step:last-child .step-number { background:var(--success); }
+    .step-time { color:var(--muted); font-size:11px; font-weight:700; letter-spacing:.13em; }
+    .step h3 { margin:26px 0; font:30px/37px Georgia,serif; }
+    .step p { margin:0; color:var(--muted); font-size:15px; line-height:24px; }
+    .fit { padding:112px 0; }
+    .fit-grid { display:grid; grid-template-columns:1fr 1fr; gap:16px; margin-top:52px; }
+    .fit-card { min-height:360px; padding:36px; border:1px solid var(--line); border-radius:16px; background:var(--surface); }
+    .fit-card.good { border-color:var(--ink); background:var(--ink); color:var(--surface); }
+    .fit-label { display:flex; align-items:center; justify-content:space-between; color:var(--alert); font-size:11px; font-weight:700; letter-spacing:.16em; }
+    .good .fit-label { color:#9cc1a6; }
+    .fit-pill { padding:8px 14px; border-radius:99px; background:#f4e2df; letter-spacing:0; }
+    .good .fit-pill { background:#233329; }
+    .fit-card h3 { margin:30px 0; font:32px/40px Georgia,serif; }
+    .fit-list { display:flex; flex-direction:column; gap:16px; margin:0; padding:0; list-style:none; color:var(--muted); font-size:15px; line-height:23px; }
+    .good .fit-list { color:#d1cec5; }
+    .faq { padding:112px 0; border-top:1px solid var(--line); background:var(--surface); }
+    .faq-grid { display:grid; grid-template-columns:420px 1fr; gap:120px; }
+    .faq h2 { margin:0; font:52px/60px Georgia,serif; letter-spacing:-.02em; }
+    .faq-aside p { width:330px; margin:18px 0 0; color:var(--muted); font-size:15px; line-height:24px; }
+    details { padding:22px 0 24px; border-bottom:1px solid var(--line); }
+    details:first-child { padding-top:0; }
+    summary { display:flex; align-items:center; justify-content:space-between; cursor:pointer; list-style:none; font:24px/32px Georgia,serif; }
+    summary::-webkit-details-marker { display:none; }
+    summary::after { content:"+"; color:var(--accent); font:20px/1 Inter,sans-serif; }
+    details[open] summary::after { content:"−"; }
+    details p { max-width:680px; margin:14px 0 0; color:var(--muted); font-size:14px; line-height:23px; }
+    .final-cta { padding:112px 0 72px; }
+    .final-cta-main { display:flex; align-items:flex-end; justify-content:space-between; }
+    .final-cta h2 { margin:20px 0 0; font:66px/74px Georgia,serif; letter-spacing:-.025em; }
+    .final-cta .button { background:var(--surface); color:var(--ink); min-height:52px; padding-inline:26px; font-size:14px; }
+    .final-cta .micro { color:#9e9b92; }
+    .final-meta { display:flex; justify-content:space-between; margin-top:70px; padding-top:24px; border-top:1px solid #3a3934; }
+    .final-meta strong { font:22px/30px Georgia,serif; }
+    .final-meta span { color:#9e9b92; font-size:12px; line-height:18px; }
+    footer { min-height:116px; border-top:1px solid #3a3934; background:var(--ink); color:var(--surface); }
+    footer .wrap { min-height:116px; display:flex; align-items:center; justify-content:space-between; }
+    .footer-brand { display:flex; align-items:center; gap:14px; font-size:12px; font-weight:700; letter-spacing:.12em; }
+    .footer-brand .brand-mark { width:32px; height:32px; border:1px solid #77736b; background:transparent; font-size:16px; }
+    .footer-links { display:flex; align-items:center; gap:26px; color:#9e9b92; font-size:12px; }
+    .footer-links a { text-decoration:none; }
+    .footer-links a:hover { color:var(--surface); }
+    @media (max-width:900px) {
+      .wrap { width:min(calc(100% - 40px),680px); }
+      .site-nav { height:auto; padding:18px 0; }
+      .nav-links { display:none; }
+      .nav-cta { min-height:42px; padding-inline:15px; }
+      .hero { min-height:auto; padding:72px 0 40px; }
+      .hero .wrap { min-height:auto; gap:72px; }
+      .hero h1 { font-size:clamp(48px,12vw,68px); line-height:1.02; }
+      .hero-bottom,.section-head,.software-top,.final-cta-main { flex-direction:column; align-items:flex-start; gap:28px; }
+      .hero-lede,.section-head-copy,.section-intro,.software p { width:100%; }
+      .software p { text-align:left; }
+      .hero-meta { gap:24px; }
+      .hero-meta div:last-child { text-align:right; }
+      .leak-map,.systems,.how,.fit,.faq { padding:80px 0; }
+      .section-title { font-size:42px; line-height:48px; }
+      .pipe-panel { margin-top:44px; padding:24px 18px; overflow-x:auto; }
+      .pipe-row { min-width:760px; grid-template-columns:90px 1fr; }
+      .software-list { grid-template-columns:1fr 1fr; }
+      .software-list span:nth-child(2) { border-right:0; }
+      .software-list span:nth-child(-n+2) { border-bottom:1px solid var(--line); }
+      .systems-grid,.secondary-systems,.steps,.fit-grid,.faq-grid { grid-template-columns:1fr; }
+      .system-card,.system-card.small { min-height:280px; }
+      .faq-grid { gap:52px; }
+      .faq-aside p { width:100%; }
+      .final-cta h2 { font-size:52px; line-height:58px; }
+      .final-meta { flex-direction:column; gap:12px; }
+      footer { padding:32px 0; }
+      footer .wrap { min-height:0; flex-direction:column; align-items:flex-start; gap:28px; }
+      .footer-links { flex-wrap:wrap; gap:16px 24px; }
+    }
+    @media (prefers-reduced-motion:reduce) { html { scroll-behavior:auto; } *,*::before,*::after { transition-duration:.01ms !important; } }
+  </style>
 </head>
 <body>
-    <header>
-        <span class="logo">Echon AI LLC</span>
-        <nav>
-            <a href="#services">Services</a>
-            <a href="#pricing">Pricing</a>
-            <a href="#contact">Contact</a>
-            <a href="/terms.html">Terms</a>
-            <a href="/privacy.html">Privacy</a>
-        </nav>
-    </header>
-
-    <main>
-        <div class="hero">
-            <h1>Never lose a job to a missed call.</h1>
-            <p class="subtitle">Echon is an implementation agency that builds and runs revenue infrastructure for home service and trades businesses — capturing every call and lead, structuring the customer journey, and making performance trackable.</p>
-        </div>
-
-        <section id="services">
-            <h2>What we sell</h2>
-            <p>Echon AI LLC is a done-for-you systems implementation partner. We design, build, and run the systems that busy home service owners and trades experts don't have time to build themselves:</p>
-
-            <h3>Revenue infrastructure for trades businesses</h3>
-            <p>For HVAC, plumbing, and similar home service shops, built into your existing CRM:</p>
-            <ul>
-                <li>Instant text-back on missed calls, web forms, and DMs so no lead goes cold</li>
-                <li>Booking confirmations and reminders that cut down no-shows</li>
-                <li>In-progress status updates so customers always know where their job stands</li>
-                <li>Automated review requests and a referral engine that turns 5-star customers into new leads</li>
-                <li>Reactivation reminders that bring past customers back for repeat business</li>
-            </ul>
-
-            <h3>Program builds for trades coaches &amp; course creators</h3>
-            <p>We turn your expertise, frameworks, and SOPs into a structured, deliverable program:</p>
-            <ul>
-                <li>Course platform setup and organization</li>
-                <li>CRM configuration and sales pipelines</li>
-                <li>Client tracking, intake forms, and delivery workflows</li>
-                <li>AI assistants that replace worksheets and guide your clients through implementation</li>
-            </ul>
-
-            <h3>Ongoing maintenance &amp; improvement</h3>
-            <ul>
-                <li>Monthly retainer for monitoring your automations, fixing what breaks, and shipping incremental improvements</li>
-                <li>Documentation of everything we build, so your system is yours — working and auditable</li>
-            </ul>
-        </section>
-
-        <section id="pricing">
-            <h2>Pricing</h2>
-            <p>Echon charges <strong>project fees for the system build-out</strong> (scoped and quoted per engagement) and offers an optional <strong>monthly retainer</strong> for maintenance and ongoing improvements.</p>
-            <p><strong>Contact us for pricing</strong> — email <a href="mailto:soren@echon.io">soren@echon.io</a> with a short description of your business and we'll put together a quote, typically within one business day.</p>
-        </section>
-
-        <section id="contact">
-            <h2>Contact</h2>
-            <div class="contact-box">
-                <p><strong>Echon AI LLC</strong></p>
-                <p>Email: <a href="mailto:soren@echon.io">soren@echon.io</a></p>
-                <p>116 Agnes Rd, Ste 200, Knoxville, TN 37919</p>
-                <p>We respond to all inquiries within one business day.</p>
-            </div>
-        </section>
-    </main>
-
-    <footer>
-        <p><strong>Echon AI LLC</strong> — Revenue infrastructure for home service &amp; trades businesses</p>
-        <p>116 Agnes Rd, Ste 200, Knoxville, TN 37919</p>
-        <p><a href="mailto:soren@echon.io">soren@echon.io</a></p>
-        <p><a href="/terms.html">Terms of Service &amp; Refund Policy</a> &middot; <a href="/privacy.html">Privacy Policy</a></p>
-        <p>&copy; 2026 Echon AI LLC. All rights reserved.</p>
-    </footer>
+  <header class="site-nav"><div class="wrap"><a class="brand" href="#top" aria-label="Echon home"><span class="brand-mark">E</span><span class="brand-name">Echon</span></a><nav class="nav-links" aria-label="Primary navigation"><a href="#leak-map">Leak Map</a><a href="#systems">Systems</a><a href="#how">How It Works</a><a href="#fit">Who It’s For</a><a href="#faq">FAQ</a></nav><a class="button nav-cta" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book a Leak Audit</a></div></header>
+  <main id="top">
+    <section class="hero"><div class="wrap"><div class="hero-copy"><p class="eyebrow">Revenue infrastructure for home service businesses</p><h1>We make every call, job,<br>and invoice pay out.</h1><div class="hero-bottom"><p class="hero-lede">We build and run the systems that catch every call, remind every booking, and collect payment the day the job is done. You run the trucks. We plug the leaks.</p><div class="hero-action"><a class="button" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book a Leak Audit</a><span class="micro">30 minutes · See your leak math</span></div></div></div><div class="hero-meta"><div>HVAC · Plumbing · Roofing · Electrical</div><div>Echon / Revenue Systems / 2026</div></div></div></section>
+    <section class="dark-section leak-map" id="leak-map"><div class="wrap"><div class="section-head"><div class="section-head-copy"><p class="eyebrow">The Leak Map</p><h2 class="section-title">Your revenue is already moving.<br>We stop it from leaking out.</h2></div><p class="section-intro">Most shops lose money between the first ring and the final invoice. Echon connects every stage into one visible pipe.</p></div><div class="pipe-panel" aria-label="Revenue leak comparison"><div class="pipe-row"><div class="pipe-label">WITHOUT<br>ECHON</div><div class="pipe-track"><div class="pipe-stage"><span class="leak-name">MISSED CALL</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">CALL</span></div><div class="pipe-stage"><span class="leak-name">NO-SHOW</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">BOOKED</span></div><div class="pipe-stage"><span class="leak-name">SILENT SHOP</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">JOB</span></div><div class="pipe-stage"><span class="leak-name">NO REVIEW</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">DONE</span></div><div class="pipe-stage"><span class="leak-name">AGING INVOICE</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">PAID</span></div><div class="pipe-stage"><span class="leak-name">NEVER RETURNS</span><span class="drop"></span><span class="connector"></span><span class="node"></span><span class="stage-name">REPEAT</span></div></div></div><div class="pipe-row"><div class="pipe-label success">WITH<br>ECHON</div><div class="pipe-track success"><div class="pipe-stage"><span class="node"></span><span class="stage-name">CALL</span></div><div class="pipe-stage"><span class="node"></span><span class="stage-name">BOOKED</span></div><div class="pipe-stage"><span class="node"></span><span class="stage-name">JOB</span></div><div class="pipe-stage"><span class="node"></span><span class="stage-name">DONE</span></div><div class="pipe-stage"><span class="node"></span><span class="stage-name">PAID</span></div><div class="pipe-stage"><span class="node"></span><span class="stage-name">REPEAT</span></div></div></div></div></div></section>
+    <section class="software"><div class="wrap"><div class="software-top"><h2>Built inside what you already pay for</h2><p>We audit what is working first. Then we connect the missing pieces without forcing a new software stack.</p></div><div class="software-list"><span>ServiceTitan</span><span>Housecall Pro</span><span>Jobber</span><span>Your current CRM</span></div></div></section>
+    <section class="systems" id="systems"><div class="wrap"><div class="section-head"><div class="section-head-copy"><p class="eyebrow">Seven Systems</p><h2 class="section-title">Your team keeps the human work.<br>The pipe handles the rest.</h2></div><p class="section-intro">Each system reinforces a role your business already needs. Together, they keep leads, jobs, and cash moving.</p></div><div class="systems-grid">
+      <article class="system-card featured" tabindex="0" role="button" aria-pressed="false" aria-label="Flip Front Desk system card"><div class="card-inner"><div class="card-face"><span class="card-label">Lead Capture</span><div><h3 class="card-title">Front Desk</h3><p class="card-copy">Never miss another call, day or night.</p></div><div class="card-foot" style="color:var(--accent)">Click to reveal the leak</div></div><div class="card-face card-back"><span class="card-label">The Leak</span><div><h3 class="card-title">Missed calls rarely call back.</h3><p class="card-copy">When nobody answers, the next shop often gets the job.</p></div><div class="card-foot">85% of missed callers never call back.</div></div></div></article>
+      <article class="system-card" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Reminders</span><div><h3 class="card-title">Scheduler</h3><p class="card-copy">Fewer empty slots. Fewer no-shows.</p></div><div class="card-foot">Click to reveal the impact</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">Protect the schedule.</h3><p class="card-copy">Timed reminders confirm the job before a slot goes empty.</p></div><div class="card-foot">Keep crews moving.</div></div></div></article>
+      <article class="system-card" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Status Updates</span><div><h3 class="card-title">Customer Success</h3><p class="card-copy">Keep customers in the loop automatically.</p></div><div class="card-foot">Stop the silent-shop leak before trust breaks.</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">No more guessing.</h3><p class="card-copy">Customers know what happens next without calling the office.</p></div><div class="card-foot">Updates build trust.</div></div></div></article>
+    </div><div class="secondary-systems">
+      <article class="system-card small" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Review Engine</span><div><h3 class="card-title">Marketing &amp;<br>Referrals</h3><p class="card-copy">Turn every finished job into the next lead.</p></div><div class="card-foot">Win on Google · Ask at the right time.</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">Earn the next call.</h3><p class="card-copy">Ask happy customers for reviews while the job is still fresh.</p></div><div class="card-foot">Proof compounds.</div></div></div></article>
+      <article class="system-card small" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Reactivation</span><div><h3 class="card-title">Retention</h3><p class="card-copy">Bring customers back before they call someone else.</p></div><div class="card-foot">Follow-up based on service date.</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">Stay remembered.</h3><p class="card-copy">Reach out when the customer is likely to need service again.</p></div><div class="card-foot">Turn one job into many.</div></div></div></article>
+      <article class="system-card small" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Payment</span><div><h3 class="card-title">Collections</h3><p class="card-copy">Get paid the moment the job is done.</p></div><div class="card-foot">Quote · Sign · Pay · Receipt</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">Close the loop.</h3><p class="card-copy">Send the right payment step before an invoice starts aging.</p></div><div class="card-foot">Finish paid.</div></div></div></article>
+      <article class="system-card small" tabindex="0" role="button" aria-pressed="false"><div class="card-inner"><div class="card-face"><span class="card-label">Routing</span><div><h3 class="card-title">Dispatcher</h3><p class="card-copy">Right tech. Right route. No double-booking.</p></div><div class="card-foot">Skill + location + live capacity</div></div><div class="card-face card-back"><span class="card-label">The Impact</span><div><h3 class="card-title">Send the right truck.</h3><p class="card-copy">Match each job with the crew that can complete it well.</p></div><div class="card-foot">Less drive time. Fewer gaps.</div></div></div></article>
+    </div></div></section>
+    <section class="how" id="how"><div class="wrap"><div class="how-head"><h2>How It Works</h2><p>Find the leak. Build the pipe. Keep it running.</p><a class="button" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book Your Leak Audit</a></div><div class="steps"><article class="step"><div class="step-top"><span class="step-number">01</span><span class="step-time">30 MINUTES</span></div><h3>Leak Audit</h3><p>We inspect your call logs, booking rate, follow-up, and payment terms. Then we show you where money leaves the pipe.</p></article><article class="step"><div class="step-top"><span class="step-number">02</span><span class="step-time">ABOUT 14 DAYS</span></div><h3>Infrastructure Build-out</h3><p>We connect your CRM, call flows, reminders, dispatch rules, review asks, and payment steps.</p></article><article class="step"><div class="step-top"><span class="step-number">03</span><span class="step-time">ONGOING</span></div><h3>Run &amp; Optimize</h3><p>We monitor the pipe, fix breaks, plug new leaks, and show you the money math each month.</p></article></div></div></section>
+    <section class="fit" id="fit"><div class="wrap"><div class="section-head"><div><p class="eyebrow">Who This Is For</p><h2 class="section-title">Built for an operator<br>with something to protect.</h2></div><p class="section-intro">Echon works best when leads already exist, but the systems around them cannot keep up.</p></div><div class="fit-grid"><article class="fit-card good"><div class="fit-label"><span>This Fits</span><span class="fit-pill">READY</span></div><h3>You already have demand.<br>Now protect the revenue.</h3><ul class="fit-list"><li>01 · Home service contractor doing $500k–$5M+ per year</li><li>02 · 3–30 trucks and steady lead flow</li><li>03 · Tired of calls, jobs, and invoices slipping through</li></ul></article><article class="fit-card"><div class="fit-label"><span>Not Yet</span><span class="fit-pill">WRONG FIT</span></div><h3>A stronger pipe cannot fix<br>an empty pipeline.</h3><ul class="fit-list"><li>01 · New business with no steady lead flow</li><li>02 · Looking for cheap leads instead of better operations</li><li>03 · Not ready to give access to the current systems</li></ul></article></div></div></section>
+    <section class="faq" id="faq"><div class="wrap faq-grid"><div class="faq-aside"><h2>FAQ</h2><p>If your setup needs a longer answer, we will map it on the Leak Audit.</p></div><div><details open><summary>What software do you use?</summary><p>We build inside ServiceTitan, Housecall Pro, Jobber, or your current CRM. If it is holding you back, we will say so.</p></details><details><summary>How fast does it go live?</summary><p>Most systems take about 14 days to build. We configure each one inside your CRM or field management system, then test the full flow before it goes live.</p></details><details><summary>What does it cost?</summary><p>Pricing depends on the size of your operation and the systems you need. A $500,000 business will not need the same plan as a $5 million business, so we scope the work after the Leak Audit.</p></details></div></div></section>
+    <section class="dark-section final-cta"><div class="wrap"><div class="final-cta-main"><div><p class="eyebrow">Your leads are already in the pipe</p><h2>See where the money<br>slips out.</h2></div><div class="hero-action"><a class="button" href="https://cal.com/soren-hagen-f3fxtg/leak-audit" target="_blank" rel="noopener noreferrer">Book a Leak Audit</a><span class="micro">30 minutes · No pitch deck</span></div></div><div class="final-meta"><strong>You run the trucks. We plug the leaks.</strong><span>Revenue infrastructure for home service businesses.</span></div></div></section>
+  </main>
+  <footer><div class="wrap"><div class="footer-brand"><span class="brand-mark">E</span><span>ECHON AI LLC</span></div><div class="footer-links"><a href="/contact.html">Contact Us</a><a href="/privacy.html">Privacy Policy</a><a href="/terms.html">Terms of Service</a><span>© 2026 Echon</span></div></div></footer>
+  <script>document.querySelectorAll('.system-card').forEach(function(card){function flip(){var active=card.classList.toggle('is-flipped');card.setAttribute('aria-pressed',String(active));}card.addEventListener('click',flip);card.addEventListener('keydown',function(event){if(event.key==='Enter'||event.key===' '){event.preventDefault();flip();}});});</script>
 </body>
 </html>
